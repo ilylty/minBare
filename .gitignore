@@ -1,0 +1,4 @@
+/target/
+*.img
+*.bin
+qemu-serial.log
